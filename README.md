@@ -32,12 +32,12 @@
 
 | Продукт | Поддерживаемые версии |
 | --- | --- |
-| **Kaspersky Security Center (KSC)** | Сервер администрирования (13–16.3), Агент администрирования (политика и события) |
+| **Kaspersky Security Center (KSC)** | Сервер администрирования (13–17.0), Агент администрирования (политика и события) |
 | **Kaspersky Endpoint Security для Windows** | 12.8, 12.11, 12.12, 14.0, 14.1, 14.2 |
 | **Kaspersky Endpoint Security для Linux** | 12.0, 12.2, 12.3, 12.4, 12.5 |
 | **Kaspersky Industrial CyberSecurity (KICS)** | KICS for Nodes (Windows) 4.0, KICS for Linux Nodes 1.5 |
 | **Kaspersky Endpoint Security для Mac** | 12.1, 12.2 |
-| **Kaspersky Endpoint Agent** | 4.0 |
+| **Kaspersky Endpoint Agent (EDR)** | 4.0 |
 | **Kaspersky Security для Windows Server** | 11.0.1 |
 | **Kaspersky Security для виртуальных сред (Легкий агент)** | Легкий агент для Windows 5.2, Сервер защиты (SVM) 5.2 и 6.5 |
 
